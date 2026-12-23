@@ -1,0 +1,22 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /admin
+Disallow: /admin/
+Disallow: /admin/*
+Disallow: /network-error
+Disallow: /register
+Disallow: /account
+Disallow: /orders
+Disallow: /cart
+Disallow: /checkout
+Disallow: /admin-login
+
+# Host
+Host: https://decorfirst.in
+
+# Sitemaps
+Sitemap: https://decorfirst.in/sitemap.xml
